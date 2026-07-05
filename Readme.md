@@ -98,7 +98,7 @@ setInterval(updateClock, 1000);
 
 This project was built by following a YouTube tutorial. The original source and structure were provided by the tutorial author — full credit goes to them for the design and logic approach.
 
-**[HTML CSS JavaScript Projects | 20 HTML CSS JS Projects 2026](https://youtu.be/p5U77bZ0CEQ?t=12633)**
+**[HTML CSS JavaScript Projects | 20 HTML CSS JS Projects 2026](https://youtu.be/p5U77bZ0CEQ?t=15104)**
 
 ---
 
