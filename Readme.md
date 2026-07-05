@@ -34,7 +34,7 @@ rolex-clock/
 
    ```bash
    git clone https://github.com/RodriStar/clock.git
-   cd rolex-clock
+   cd clock
    ```
 
 2. **Open the app**
